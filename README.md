@@ -6,10 +6,6 @@ It upgrades the last known GOG release to include the Enhanced Edition's feature
 a 4K interface and modern WASD controls, and it removes the Steam dependencies that the Enhanced
 Edition introduced.
 
-Note: the GOG version this patch targets (1.28.3E, build 18993) was delisted on 29 June 2026, and the
-Steam version (Enhanced Edition) was delisted at the end of June 2026. Since then, the game can
-no longer be bought from any digital store.
-
 ## Features
 
 - **Enhanced Edition content (R1.28.8):** improved aiming, four new bonus missions, unit fixes and
