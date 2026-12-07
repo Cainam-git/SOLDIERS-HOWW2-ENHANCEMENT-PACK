@@ -48,7 +48,6 @@ Edition introduced.
 
 - **The pack's code:** GPL-3.0 (see [LICENSE](LICENSE)), because it builds on GPL-3.0 code by zocker_160
   and Zenju.
-- **The game's program, data, music, videos and artwork:** not covered by this licence. They remain the
-  property of Best Way and the game's publishers. They are included as a patch for people who own the GOG release; the game itself is sold separately on GOG and Steam.
+**The game's program, data, music, videos and artwork:** not covered by this licence. They remain the property of Best Way and the game's publishers, and are included only as a patch for owners of the GOG release. The game itself is sold on GOG and Steam.
 - **The HD Project textures:** not covered by this licence. They remain the property of Suffskin and are
   included unchanged.
