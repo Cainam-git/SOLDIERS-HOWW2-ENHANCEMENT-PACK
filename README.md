@@ -2,7 +2,7 @@
 
 A fan-made patch for the 2004 game *Soldiers: Heroes of World War II*.
 
-It upgrades the last known GOG release to include the Enhanced Edition's features, HD textures,
+It upgrades the GOG release (1.28.3E) to include the Enhanced Edition's features, HD textures,
 a 4K interface and modern WASD controls, and it removes the Steam dependencies that the Enhanced
 Edition introduced.
 
@@ -49,6 +49,6 @@ Edition introduced.
 - **The pack's code:** GPL-3.0 (see [LICENSE](LICENSE)), because it builds on GPL-3.0 code by zocker_160
   and Zenju.
 - **The game's program, data, music, videos and artwork:** not covered by this licence. They remain the
-  property of Best Way and the game's publishers, and are included only because the game is no longer sold.
+  property of Best Way and the game's publishers. They are included as a patch for people who own the GOG release; the game itself is sold separately on GOG and Steam.
 - **The HD Project textures:** not covered by this licence. They remain the property of Suffskin and are
   included unchanged.
